@@ -1,0 +1,9 @@
+﻿modelo,variables,aciertos_perdidos,aciertos_ganados,FA_evitadas,FA_añadidas
+Regresión logística,Base + ΔNBR,0,0,0,2
+Regresión logística,Base + ΔMNDWI,0,0,0,1
+Regresión logística,Base + HAND,0,0,0,0
+Regresión logística,Base + las tres variables,0,0,0,3
+Random Forest,Base + ΔNBR,1,1,2,0
+Random Forest,Base + ΔMNDWI,1,0,2,0
+Random Forest,Base + HAND,1,1,3,0
+Random Forest,Base + las tres variables,1,0,0,1

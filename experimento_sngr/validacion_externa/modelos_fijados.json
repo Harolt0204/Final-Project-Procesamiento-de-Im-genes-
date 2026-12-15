@@ -1,0 +1,50 @@
+{
+  "archivo_desarrollo": "desarrollo_con_confusores.csv",
+  "sha256_desarrollo": "60bc6689570d5785c6d1e86917a79140d261b12b23275e64d982c6a0ea73ab9c",
+  "version_sklearn": "1.9.1",
+  "anios_desarrollo": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "eventos_desarrollo": 46,
+  "sensibilidad_objetivo_desarrollo": 0.9,
+  "radio_m": 100,
+  "cobertura_comun_minima": 0.7,
+  "ventana_dias_por_lado": 60,
+  "fecha_minima_externa": "2024-01-01",
+  "distancia_minima_a_sitios_previos_m": 100,
+  "modelos": {
+    "logistica_base": {
+      "algoritmo": "Regresión logística estandarizada",
+      "hiperparametros": {
+        "class_weight": "balanced",
+        "max_iter": 1000
+      },
+      "variables": [
+        "dNDVI_p10",
+        "pendiente_deg_p90",
+        "lluvia_7d_mm"
+      ],
+      "umbral": 0.5857709079752286
+    },
+    "bosque_HAND": {
+      "algoritmo": "Random Forest",
+      "hiperparametros": {
+        "class_weight": "balanced",
+        "n_estimators": 300,
+        "max_depth": 3,
+        "min_samples_leaf": 3,
+        "random_state": 42
+      },
+      "variables": [
+        "dNDVI_p10",
+        "pendiente_deg_p90",
+        "lluvia_7d_mm",
+        "HAND_m_median"
+      ],
+      "umbral": 0.44053876678876674
+    }
+  }
+}

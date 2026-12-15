@@ -1,0 +1,11 @@
+﻿modelo,variables,VP,FP,FN,FA_incendios,FA_inundaciones,precision,sensibilidad,F1,AP_desarrollo
+Regresión logística,Base,23,3,0,2,1,0.884615,1.000000,0.938776,0.963922
+Regresión logística,Base + ΔNBR,23,5,0,4,1,0.821429,1.000000,0.901961,0.939698
+Regresión logística,Base + ΔMNDWI,23,4,0,3,1,0.851852,1.000000,0.920000,0.936516
+Regresión logística,Base + HAND,23,3,0,2,1,0.884615,1.000000,0.938776,0.963922
+Regresión logística,Base + las tres variables,23,6,0,5,1,0.793103,1.000000,0.884615,0.921990
+Random Forest,Base,21,6,2,5,1,0.777778,0.913043,0.840000,0.939669
+Random Forest,Base + ΔNBR,21,4,2,3,1,0.840000,0.913043,0.875000,0.951605
+Random Forest,Base + ΔMNDWI,20,4,3,3,1,0.833333,0.869565,0.851064,0.939924
+Random Forest,Base + HAND,21,3,2,2,1,0.875000,0.913043,0.893617,0.941995
+Random Forest,Base + las tres variables,20,7,3,6,1,0.740741,0.869565,0.800000,0.874936

@@ -1,0 +1,461 @@
+﻿id_sngr,anio,clase,positivo,modelo,variables,puntaje,umbral_interno,detectado
+37559,2019,Deslizamiento,True,Regresión logística,Base,0.696900,0.549150,True
+37563,2019,Inundación,False,Regresión logística,Base,0.893662,0.549150,True
+37568,2019,Deslizamiento,True,Regresión logística,Base,0.985352,0.549150,True
+40591,2019,Incendio forestal,False,Regresión logística,Base,0.394192,0.549150,False
+40624,2019,Incendio forestal,False,Regresión logística,Base,0.382803,0.549150,False
+40635,2019,Incendio forestal,False,Regresión logística,Base,0.134141,0.549150,False
+40643,2019,Incendio forestal,False,Regresión logística,Base,0.166777,0.549150,False
+40775,2019,Incendio forestal,False,Regresión logística,Base,0.160576,0.549150,False
+40791,2019,Incendio forestal,False,Regresión logística,Base,0.050638,0.549150,False
+37595,2019,Deslizamiento,True,Regresión logística,Base,0.850951,0.549150,True
+37600,2019,Deslizamiento,True,Regresión logística,Base,0.998950,0.549150,True
+37604,2019,Deslizamiento,True,Regresión logística,Base,0.994784,0.549150,True
+42868,2020,Deslizamiento,True,Regresión logística,Base,0.759255,0.545866,True
+42870,2020,Deslizamiento,True,Regresión logística,Base,0.987028,0.545866,True
+42878,2020,Deslizamiento,True,Regresión logística,Base,0.985484,0.545866,True
+46184,2020,Incendio forestal,False,Regresión logística,Base,0.040004,0.545866,False
+46211,2020,Incendio forestal,False,Regresión logística,Base,0.034672,0.545866,False
+46220,2020,Incendio forestal,False,Regresión logística,Base,0.025554,0.545866,False
+49053,2021,Deslizamiento,True,Regresión logística,Base,0.911764,0.438444,True
+49062,2021,Incendio forestal,False,Regresión logística,Base,0.036132,0.438444,False
+49069,2021,Deslizamiento,True,Regresión logística,Base,0.597186,0.438444,True
+49128,2021,Incendio forestal,False,Regresión logística,Base,0.238109,0.438444,False
+49137,2021,Incendio forestal,False,Regresión logística,Base,0.518381,0.438444,True
+49138,2021,Incendio forestal,False,Regresión logística,Base,0.099960,0.438444,False
+49146,2021,Incendio forestal,False,Regresión logística,Base,0.118497,0.438444,False
+49164,2021,Deslizamiento,True,Regresión logística,Base,0.809729,0.438444,True
+49180,2021,Deslizamiento,True,Regresión logística,Base,0.642150,0.438444,True
+49181,2021,Deslizamiento,True,Regresión logística,Base,0.580498,0.438444,True
+49182,2021,Deslizamiento,True,Regresión logística,Base,0.593651,0.438444,True
+49183,2021,Deslizamiento,True,Regresión logística,Base,0.850171,0.438444,True
+49184,2021,Deslizamiento,True,Regresión logística,Base,0.458555,0.438444,True
+49172,2021,Deslizamiento,True,Regresión logística,Base,0.585771,0.438444,True
+49173,2021,Deslizamiento,True,Regresión logística,Base,0.950985,0.438444,True
+52467,2022,Deslizamiento,True,Regresión logística,Base,0.616276,0.445445,True
+52402,2022,Deslizamiento,True,Regresión logística,Base,0.906265,0.445445,True
+53562,2022,Deslizamiento,True,Regresión logística,Base,0.972143,0.445445,True
+53955,2022,Inundación,False,Regresión logística,Base,0.018421,0.445445,False
+53957,2022,Inundación,False,Regresión logística,Base,0.019563,0.445445,False
+53967,2022,Deslizamiento,True,Regresión logística,Base,0.646079,0.445445,True
+53431,2022,Deslizamiento,True,Regresión logística,Base,0.988362,0.445445,True
+54200,2022,Incendio forestal,False,Regresión logística,Base,0.057377,0.445445,False
+54283,2022,Incendio forestal,False,Regresión logística,Base,0.065216,0.445445,False
+54427,2022,Incendio forestal,False,Regresión logística,Base,0.038730,0.445445,False
+54816,2022,Incendio forestal,False,Regresión logística,Base,0.369068,0.445445,False
+54883,2022,Incendio forestal,False,Regresión logística,Base,0.044883,0.445445,False
+55273,2022,Incendio forestal,False,Regresión logística,Base,0.482183,0.445445,True
+37559,2019,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.686551,0.429013,True
+37563,2019,Inundación,False,Regresión logística,Base + ΔNBR,0.917700,0.429013,True
+37568,2019,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.987800,0.429013,True
+40591,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.395589,0.429013,False
+40624,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.446827,0.429013,True
+40635,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.109104,0.429013,False
+40643,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.170066,0.429013,False
+40775,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.364473,0.429013,False
+40791,2019,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.072850,0.429013,False
+37595,2019,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.853755,0.429013,True
+37600,2019,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.998964,0.429013,True
+37604,2019,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.994000,0.429013,True
+42868,2020,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.837277,0.550963,True
+42870,2020,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.984953,0.550963,True
+42878,2020,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.984480,0.550963,True
+46184,2020,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.038506,0.550963,False
+46211,2020,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.034141,0.550963,False
+46220,2020,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.023673,0.550963,False
+49053,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.926388,0.406324,True
+49062,2021,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.028319,0.406324,False
+49069,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.629777,0.406324,True
+49128,2021,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.292409,0.406324,False
+49137,2021,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.683768,0.406324,True
+49138,2021,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.099812,0.406324,False
+49146,2021,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.349897,0.406324,False
+49164,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.779534,0.406324,True
+49180,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.612636,0.406324,True
+49181,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.588478,0.406324,True
+49182,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.539280,0.406324,True
+49183,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.852685,0.406324,True
+49184,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.486803,0.406324,True
+49172,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.558066,0.406324,True
+49173,2021,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.952037,0.406324,True
+52467,2022,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.599819,0.413648,True
+52402,2022,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.902245,0.413648,True
+53562,2022,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.973008,0.413648,True
+53955,2022,Inundación,False,Regresión logística,Base + ΔNBR,0.020324,0.413648,False
+53957,2022,Inundación,False,Regresión logística,Base + ΔNBR,0.013956,0.413648,False
+53967,2022,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.530506,0.413648,True
+53431,2022,Deslizamiento,True,Regresión logística,Base + ΔNBR,0.978414,0.413648,True
+54200,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.047363,0.413648,False
+54283,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.060878,0.413648,False
+54427,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.038090,0.413648,False
+54816,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.496866,0.413648,True
+54883,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.052934,0.413648,False
+55273,2022,Incendio forestal,False,Regresión logística,Base + ΔNBR,0.577327,0.413648,True
+37559,2019,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.676692,0.552090,True
+37563,2019,Inundación,False,Regresión logística,Base + ΔMNDWI,0.911210,0.552090,True
+37568,2019,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.982902,0.552090,True
+40591,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.352509,0.552090,False
+40624,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.460037,0.552090,False
+40635,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.114482,0.552090,False
+40643,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.126823,0.552090,False
+40775,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.428133,0.552090,False
+40791,2019,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.062362,0.552090,False
+37595,2019,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.820395,0.552090,True
+37600,2019,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.998354,0.552090,True
+37604,2019,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.993116,0.552090,True
+42868,2020,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.923179,0.506229,True
+42870,2020,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.983178,0.506229,True
+42878,2020,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.983393,0.506229,True
+46184,2020,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.037931,0.506229,False
+46211,2020,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.028023,0.506229,False
+46220,2020,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.021594,0.506229,False
+49053,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.908167,0.443776,True
+49062,2021,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.036733,0.443776,False
+49069,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.592088,0.443776,True
+49128,2021,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.223073,0.443776,False
+49137,2021,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.494153,0.443776,True
+49138,2021,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.097567,0.443776,False
+49146,2021,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.102324,0.443776,False
+49164,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.815556,0.443776,True
+49180,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.643738,0.443776,True
+49181,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.575342,0.443776,True
+49182,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.604214,0.443776,True
+49183,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.850218,0.443776,True
+49184,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.454324,0.443776,True
+49172,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.602461,0.443776,True
+49173,2021,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.952337,0.443776,True
+52467,2022,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.658936,0.418364,True
+52402,2022,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.874925,0.418364,True
+53562,2022,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.952289,0.418364,True
+53955,2022,Inundación,False,Regresión logística,Base + ΔMNDWI,0.013092,0.418364,False
+53957,2022,Inundación,False,Regresión logística,Base + ΔMNDWI,0.011961,0.418364,False
+53967,2022,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.450583,0.418364,True
+53431,2022,Deslizamiento,True,Regresión logística,Base + ΔMNDWI,0.974234,0.418364,True
+54200,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.040250,0.418364,False
+54283,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.038827,0.418364,False
+54427,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.024080,0.418364,False
+54816,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.547336,0.418364,True
+54883,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.050599,0.418364,False
+55273,2022,Incendio forestal,False,Regresión logística,Base + ΔMNDWI,0.759258,0.418364,True
+37559,2019,Deslizamiento,True,Regresión logística,Base + HAND,0.642787,0.567849,True
+37563,2019,Inundación,False,Regresión logística,Base + HAND,0.897937,0.567849,True
+37568,2019,Deslizamiento,True,Regresión logística,Base + HAND,0.986551,0.567849,True
+40591,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.407882,0.567849,False
+40624,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.374479,0.567849,False
+40635,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.128051,0.567849,False
+40643,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.155185,0.567849,False
+40775,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.155006,0.567849,False
+40791,2019,Incendio forestal,False,Regresión logística,Base + HAND,0.052990,0.567849,False
+37595,2019,Deslizamiento,True,Regresión logística,Base + HAND,0.861011,0.567849,True
+37600,2019,Deslizamiento,True,Regresión logística,Base + HAND,0.999039,0.567849,True
+37604,2019,Deslizamiento,True,Regresión logística,Base + HAND,0.994097,0.567849,True
+42868,2020,Deslizamiento,True,Regresión logística,Base + HAND,0.745118,0.551901,True
+42870,2020,Deslizamiento,True,Regresión logística,Base + HAND,0.986213,0.551901,True
+42878,2020,Deslizamiento,True,Regresión logística,Base + HAND,0.983672,0.551901,True
+46184,2020,Incendio forestal,False,Regresión logística,Base + HAND,0.038147,0.551901,False
+46211,2020,Incendio forestal,False,Regresión logística,Base + HAND,0.036408,0.551901,False
+46220,2020,Incendio forestal,False,Regresión logística,Base + HAND,0.026009,0.551901,False
+49053,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.913525,0.427147,True
+49062,2021,Incendio forestal,False,Regresión logística,Base + HAND,0.035346,0.427147,False
+49069,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.603498,0.427147,True
+49128,2021,Incendio forestal,False,Regresión logística,Base + HAND,0.237074,0.427147,False
+49137,2021,Incendio forestal,False,Regresión logística,Base + HAND,0.521871,0.427147,True
+49138,2021,Incendio forestal,False,Regresión logística,Base + HAND,0.096286,0.427147,False
+49146,2021,Incendio forestal,False,Regresión logística,Base + HAND,0.120581,0.427147,False
+49164,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.808441,0.427147,True
+49180,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.629307,0.427147,True
+49181,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.583740,0.427147,True
+49182,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.586290,0.427147,True
+49183,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.867276,0.427147,True
+49184,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.463999,0.427147,True
+49172,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.576785,0.427147,True
+49173,2021,Deslizamiento,True,Regresión logística,Base + HAND,0.949566,0.427147,True
+52467,2022,Deslizamiento,True,Regresión logística,Base + HAND,0.612458,0.447835,True
+52402,2022,Deslizamiento,True,Regresión logística,Base + HAND,0.899512,0.447835,True
+53562,2022,Deslizamiento,True,Regresión logística,Base + HAND,0.975996,0.447835,True
+53955,2022,Inundación,False,Regresión logística,Base + HAND,0.017726,0.447835,False
+53957,2022,Inundación,False,Regresión logística,Base + HAND,0.019018,0.447835,False
+53967,2022,Deslizamiento,True,Regresión logística,Base + HAND,0.643286,0.447835,True
+53431,2022,Deslizamiento,True,Regresión logística,Base + HAND,0.987800,0.447835,True
+54200,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.057094,0.447835,False
+54283,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.063934,0.447835,False
+54427,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.037796,0.447835,False
+54816,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.360702,0.447835,False
+54883,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.044775,0.447835,False
+55273,2022,Incendio forestal,False,Regresión logística,Base + HAND,0.491131,0.447835,True
+37559,2019,Deslizamiento,True,Regresión logística,Base + las tres variables,0.656777,0.453949,True
+37563,2019,Inundación,False,Regresión logística,Base + las tres variables,0.920651,0.453949,True
+37568,2019,Deslizamiento,True,Regresión logística,Base + las tres variables,0.985661,0.453949,True
+40591,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.365190,0.453949,False
+40624,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.469637,0.453949,True
+40635,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.102556,0.453949,False
+40643,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.131682,0.453949,False
+40775,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.489764,0.453949,True
+40791,2019,Incendio forestal,False,Regresión logística,Base + las tres variables,0.071789,0.453949,False
+37595,2019,Deslizamiento,True,Regresión logística,Base + las tres variables,0.834463,0.453949,True
+37600,2019,Deslizamiento,True,Regresión logística,Base + las tres variables,0.998615,0.453949,True
+37604,2019,Deslizamiento,True,Regresión logística,Base + las tres variables,0.992815,0.453949,True
+42868,2020,Deslizamiento,True,Regresión logística,Base + las tres variables,0.914055,0.485210,True
+42870,2020,Deslizamiento,True,Regresión logística,Base + las tres variables,0.981796,0.485210,True
+42878,2020,Deslizamiento,True,Regresión logística,Base + las tres variables,0.981156,0.485210,True
+46184,2020,Incendio forestal,False,Regresión logística,Base + las tres variables,0.035430,0.485210,False
+46211,2020,Incendio forestal,False,Regresión logística,Base + las tres variables,0.030137,0.485210,False
+46220,2020,Incendio forestal,False,Regresión logística,Base + las tres variables,0.021792,0.485210,False
+49053,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.923258,0.426936,True
+49062,2021,Incendio forestal,False,Regresión logística,Base + las tres variables,0.027434,0.426936,False
+49069,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.633559,0.426936,True
+49128,2021,Incendio forestal,False,Regresión logística,Base + las tres variables,0.259420,0.426936,False
+49137,2021,Incendio forestal,False,Regresión logística,Base + las tres variables,0.671416,0.426936,True
+49138,2021,Incendio forestal,False,Regresión logística,Base + las tres variables,0.089896,0.426936,False
+49146,2021,Incendio forestal,False,Regresión logística,Base + las tres variables,0.343528,0.426936,False
+49164,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.787508,0.426936,True
+49180,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.594184,0.426936,True
+49181,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.580582,0.426936,True
+49182,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.548833,0.426936,True
+49183,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.872626,0.426936,True
+49184,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.490721,0.426936,True
+49172,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.591741,0.426936,True
+49173,2021,Deslizamiento,True,Regresión logística,Base + las tres variables,0.954539,0.426936,True
+52467,2022,Deslizamiento,True,Regresión logística,Base + las tres variables,0.631719,0.404445,True
+52402,2022,Deslizamiento,True,Regresión logística,Base + las tres variables,0.858989,0.404445,True
+53562,2022,Deslizamiento,True,Regresión logística,Base + las tres variables,0.969781,0.404445,True
+53955,2022,Inundación,False,Regresión logística,Base + las tres variables,0.012049,0.404445,False
+53957,2022,Inundación,False,Regresión logística,Base + las tres variables,0.009826,0.404445,False
+53967,2022,Deslizamiento,True,Regresión logística,Base + las tres variables,0.417000,0.404445,True
+53431,2022,Deslizamiento,True,Regresión logística,Base + las tres variables,0.968283,0.404445,True
+54200,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.036850,0.404445,False
+54283,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.036279,0.404445,False
+54427,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.022488,0.404445,False
+54816,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.552187,0.404445,True
+54883,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.050581,0.404445,False
+55273,2022,Incendio forestal,False,Regresión logística,Base + las tres variables,0.778847,0.404445,True
+37559,2019,Deslizamiento,True,Random Forest,Base,0.727427,0.522054,True
+37563,2019,Inundación,False,Random Forest,Base,0.731556,0.522054,True
+37568,2019,Deslizamiento,True,Random Forest,Base,0.910239,0.522054,True
+40591,2019,Incendio forestal,False,Random Forest,Base,0.468704,0.522054,False
+40624,2019,Incendio forestal,False,Random Forest,Base,0.548587,0.522054,True
+40635,2019,Incendio forestal,False,Random Forest,Base,0.428737,0.522054,False
+40643,2019,Incendio forestal,False,Random Forest,Base,0.315389,0.522054,False
+40775,2019,Incendio forestal,False,Random Forest,Base,0.239949,0.522054,False
+40791,2019,Incendio forestal,False,Random Forest,Base,0.023239,0.522054,False
+37595,2019,Deslizamiento,True,Random Forest,Base,0.781518,0.522054,True
+37600,2019,Deslizamiento,True,Random Forest,Base,0.775504,0.522054,True
+37604,2019,Deslizamiento,True,Random Forest,Base,0.780517,0.522054,True
+42868,2020,Deslizamiento,True,Random Forest,Base,0.287817,0.424908,False
+42870,2020,Deslizamiento,True,Random Forest,Base,0.835242,0.424908,True
+42878,2020,Deslizamiento,True,Random Forest,Base,0.913971,0.424908,True
+46184,2020,Incendio forestal,False,Random Forest,Base,0.053657,0.424908,False
+46211,2020,Incendio forestal,False,Random Forest,Base,0.053501,0.424908,False
+46220,2020,Incendio forestal,False,Random Forest,Base,0.047862,0.424908,False
+49053,2021,Deslizamiento,True,Random Forest,Base,0.878648,0.308802,True
+49062,2021,Incendio forestal,False,Random Forest,Base,0.051788,0.308802,False
+49069,2021,Deslizamiento,True,Random Forest,Base,0.685399,0.308802,True
+49128,2021,Incendio forestal,False,Random Forest,Base,0.478526,0.308802,True
+49137,2021,Incendio forestal,False,Random Forest,Base,0.505795,0.308802,True
+49138,2021,Incendio forestal,False,Random Forest,Base,0.416094,0.308802,True
+49146,2021,Incendio forestal,False,Random Forest,Base,0.170705,0.308802,False
+49164,2021,Deslizamiento,True,Random Forest,Base,0.519358,0.308802,True
+49180,2021,Deslizamiento,True,Random Forest,Base,0.869205,0.308802,True
+49181,2021,Deslizamiento,True,Random Forest,Base,0.563215,0.308802,True
+49182,2021,Deslizamiento,True,Random Forest,Base,0.822582,0.308802,True
+49183,2021,Deslizamiento,True,Random Forest,Base,0.769548,0.308802,True
+49184,2021,Deslizamiento,True,Random Forest,Base,0.376300,0.308802,True
+49172,2021,Deslizamiento,True,Random Forest,Base,0.750705,0.308802,True
+49173,2021,Deslizamiento,True,Random Forest,Base,0.834920,0.308802,True
+52467,2022,Deslizamiento,True,Random Forest,Base,0.674640,0.430540,True
+52402,2022,Deslizamiento,True,Random Forest,Base,0.869360,0.430540,True
+53562,2022,Deslizamiento,True,Random Forest,Base,0.885659,0.430540,True
+53955,2022,Inundación,False,Random Forest,Base,0.043721,0.430540,False
+53957,2022,Inundación,False,Random Forest,Base,0.032584,0.430540,False
+53967,2022,Deslizamiento,True,Random Forest,Base,0.366419,0.430540,False
+53431,2022,Deslizamiento,True,Random Forest,Base,0.826120,0.430540,True
+54200,2022,Incendio forestal,False,Random Forest,Base,0.039769,0.430540,False
+54283,2022,Incendio forestal,False,Random Forest,Base,0.028669,0.430540,False
+54427,2022,Incendio forestal,False,Random Forest,Base,0.024540,0.430540,False
+54816,2022,Incendio forestal,False,Random Forest,Base,0.334281,0.430540,False
+54883,2022,Incendio forestal,False,Random Forest,Base,0.045938,0.430540,False
+55273,2022,Incendio forestal,False,Random Forest,Base,0.735078,0.430540,True
+37559,2019,Deslizamiento,True,Random Forest,Base + ΔNBR,0.800843,0.558549,True
+37563,2019,Inundación,False,Random Forest,Base + ΔNBR,0.781589,0.558549,True
+37568,2019,Deslizamiento,True,Random Forest,Base + ΔNBR,0.970822,0.558549,True
+40591,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.340066,0.558549,False
+40624,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.574547,0.558549,True
+40635,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.280336,0.558549,False
+40643,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.216148,0.558549,False
+40775,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.252299,0.558549,False
+40791,2019,Incendio forestal,False,Random Forest,Base + ΔNBR,0.014595,0.558549,False
+37595,2019,Deslizamiento,True,Random Forest,Base + ΔNBR,0.882412,0.558549,True
+37600,2019,Deslizamiento,True,Random Forest,Base + ΔNBR,0.890559,0.558549,True
+37604,2019,Deslizamiento,True,Random Forest,Base + ΔNBR,0.876356,0.558549,True
+42868,2020,Deslizamiento,True,Random Forest,Base + ΔNBR,0.168807,0.431266,False
+42870,2020,Deslizamiento,True,Random Forest,Base + ΔNBR,0.918930,0.431266,True
+42878,2020,Deslizamiento,True,Random Forest,Base + ΔNBR,0.958853,0.431266,True
+46184,2020,Incendio forestal,False,Random Forest,Base + ΔNBR,0.023808,0.431266,False
+46211,2020,Incendio forestal,False,Random Forest,Base + ΔNBR,0.007055,0.431266,False
+46220,2020,Incendio forestal,False,Random Forest,Base + ΔNBR,0.010714,0.431266,False
+49053,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.901224,0.363729,True
+49062,2021,Incendio forestal,False,Random Forest,Base + ΔNBR,0.018893,0.363729,False
+49069,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.716618,0.363729,True
+49128,2021,Incendio forestal,False,Random Forest,Base + ΔNBR,0.314631,0.363729,False
+49137,2021,Incendio forestal,False,Random Forest,Base + ΔNBR,0.426750,0.363729,True
+49138,2021,Incendio forestal,False,Random Forest,Base + ΔNBR,0.259660,0.363729,False
+49146,2021,Incendio forestal,False,Random Forest,Base + ΔNBR,0.176624,0.363729,False
+49164,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.431440,0.363729,True
+49180,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.841015,0.363729,True
+49181,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.611922,0.363729,True
+49182,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.826223,0.363729,True
+49183,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.840072,0.363729,True
+49184,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.316265,0.363729,False
+49172,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.783658,0.363729,True
+49173,2021,Deslizamiento,True,Random Forest,Base + ΔNBR,0.884252,0.363729,True
+52467,2022,Deslizamiento,True,Random Forest,Base + ΔNBR,0.698490,0.444176,True
+52402,2022,Deslizamiento,True,Random Forest,Base + ΔNBR,0.947311,0.444176,True
+53562,2022,Deslizamiento,True,Random Forest,Base + ΔNBR,0.950909,0.444176,True
+53955,2022,Inundación,False,Random Forest,Base + ΔNBR,0.020167,0.444176,False
+53957,2022,Inundación,False,Random Forest,Base + ΔNBR,0.018763,0.444176,False
+53967,2022,Deslizamiento,True,Random Forest,Base + ΔNBR,0.446746,0.444176,True
+53431,2022,Deslizamiento,True,Random Forest,Base + ΔNBR,0.850914,0.444176,True
+54200,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.012648,0.444176,False
+54283,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.008389,0.444176,False
+54427,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.005333,0.444176,False
+54816,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.338475,0.444176,False
+54883,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.016833,0.444176,False
+55273,2022,Incendio forestal,False,Random Forest,Base + ΔNBR,0.782164,0.444176,True
+37559,2019,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.839799,0.515883,True
+37563,2019,Inundación,False,Random Forest,Base + ΔMNDWI,0.798359,0.515883,True
+37568,2019,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.979627,0.515883,True
+40591,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.317859,0.515883,False
+40624,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.615885,0.515883,True
+40635,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.232736,0.515883,False
+40643,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.193115,0.515883,False
+40775,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.306884,0.515883,False
+40791,2019,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.044381,0.515883,False
+37595,2019,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.884683,0.515883,True
+37600,2019,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.900380,0.515883,True
+37604,2019,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.851049,0.515883,True
+42868,2020,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.228645,0.441955,False
+42870,2020,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.889459,0.441955,True
+42878,2020,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.965555,0.441955,True
+46184,2020,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.011923,0.441955,False
+46211,2020,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.011562,0.441955,False
+46220,2020,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.006867,0.441955,False
+49053,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.923910,0.358595,True
+49062,2021,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.039017,0.358595,False
+49069,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.684402,0.358595,True
+49128,2021,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.335216,0.358595,False
+49137,2021,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.410245,0.358595,True
+49138,2021,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.270334,0.358595,False
+49146,2021,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.136302,0.358595,False
+49164,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.463571,0.358595,True
+49180,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.841548,0.358595,True
+49181,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.613743,0.358595,True
+49182,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.795483,0.358595,True
+49183,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.805765,0.358595,True
+49184,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.314567,0.358595,False
+49172,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.738851,0.358595,True
+49173,2021,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.859694,0.358595,True
+52467,2022,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.726106,0.488553,True
+52402,2022,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.805525,0.488553,True
+53562,2022,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.807755,0.488553,True
+53955,2022,Inundación,False,Random Forest,Base + ΔMNDWI,0.023875,0.488553,False
+53957,2022,Inundación,False,Random Forest,Base + ΔMNDWI,0.007032,0.488553,False
+53967,2022,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.445487,0.488553,False
+53431,2022,Deslizamiento,True,Random Forest,Base + ΔMNDWI,0.784457,0.488553,True
+54200,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.015651,0.488553,False
+54283,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.015651,0.488553,False
+54427,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.006476,0.488553,False
+54816,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.411667,0.488553,False
+54883,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.047412,0.488553,False
+55273,2022,Incendio forestal,False,Random Forest,Base + ΔMNDWI,0.783667,0.488553,True
+37559,2019,Deslizamiento,True,Random Forest,Base + HAND,0.795208,0.457344,True
+37563,2019,Inundación,False,Random Forest,Base + HAND,0.801915,0.457344,True
+37568,2019,Deslizamiento,True,Random Forest,Base + HAND,0.978657,0.457344,True
+40591,2019,Incendio forestal,False,Random Forest,Base + HAND,0.350183,0.457344,False
+40624,2019,Incendio forestal,False,Random Forest,Base + HAND,0.580258,0.457344,True
+40635,2019,Incendio forestal,False,Random Forest,Base + HAND,0.264404,0.457344,False
+40643,2019,Incendio forestal,False,Random Forest,Base + HAND,0.192251,0.457344,False
+40775,2019,Incendio forestal,False,Random Forest,Base + HAND,0.260056,0.457344,False
+40791,2019,Incendio forestal,False,Random Forest,Base + HAND,0.045152,0.457344,False
+37595,2019,Deslizamiento,True,Random Forest,Base + HAND,0.921569,0.457344,True
+37600,2019,Deslizamiento,True,Random Forest,Base + HAND,0.933493,0.457344,True
+37604,2019,Deslizamiento,True,Random Forest,Base + HAND,0.826548,0.457344,True
+42868,2020,Deslizamiento,True,Random Forest,Base + HAND,0.150263,0.434556,False
+42870,2020,Deslizamiento,True,Random Forest,Base + HAND,0.900613,0.434556,True
+42878,2020,Deslizamiento,True,Random Forest,Base + HAND,0.940022,0.434556,True
+46184,2020,Incendio forestal,False,Random Forest,Base + HAND,0.037363,0.434556,False
+46211,2020,Incendio forestal,False,Random Forest,Base + HAND,0.014130,0.434556,False
+46220,2020,Incendio forestal,False,Random Forest,Base + HAND,0.003305,0.434556,False
+49053,2021,Deslizamiento,True,Random Forest,Base + HAND,0.843078,0.389799,True
+49062,2021,Incendio forestal,False,Random Forest,Base + HAND,0.057344,0.389799,False
+49069,2021,Deslizamiento,True,Random Forest,Base + HAND,0.673205,0.389799,True
+49128,2021,Incendio forestal,False,Random Forest,Base + HAND,0.304209,0.389799,False
+49137,2021,Incendio forestal,False,Random Forest,Base + HAND,0.361510,0.389799,False
+49138,2021,Incendio forestal,False,Random Forest,Base + HAND,0.338349,0.389799,False
+49146,2021,Incendio forestal,False,Random Forest,Base + HAND,0.116562,0.389799,False
+49164,2021,Deslizamiento,True,Random Forest,Base + HAND,0.440539,0.389799,True
+49180,2021,Deslizamiento,True,Random Forest,Base + HAND,0.867318,0.389799,True
+49181,2021,Deslizamiento,True,Random Forest,Base + HAND,0.591474,0.389799,True
+49182,2021,Deslizamiento,True,Random Forest,Base + HAND,0.831559,0.389799,True
+49183,2021,Deslizamiento,True,Random Forest,Base + HAND,0.798516,0.389799,True
+49184,2021,Deslizamiento,True,Random Forest,Base + HAND,0.284944,0.389799,False
+49172,2021,Deslizamiento,True,Random Forest,Base + HAND,0.792665,0.389799,True
+49173,2021,Deslizamiento,True,Random Forest,Base + HAND,0.911985,0.389799,True
+52467,2022,Deslizamiento,True,Random Forest,Base + HAND,0.704271,0.424643,True
+52402,2022,Deslizamiento,True,Random Forest,Base + HAND,0.955838,0.424643,True
+53562,2022,Deslizamiento,True,Random Forest,Base + HAND,0.912695,0.424643,True
+53955,2022,Inundación,False,Random Forest,Base + HAND,0.070644,0.424643,False
+53957,2022,Inundación,False,Random Forest,Base + HAND,0.028620,0.424643,False
+53967,2022,Deslizamiento,True,Random Forest,Base + HAND,0.443553,0.424643,True
+53431,2022,Deslizamiento,True,Random Forest,Base + HAND,0.932998,0.424643,True
+54200,2022,Incendio forestal,False,Random Forest,Base + HAND,0.010241,0.424643,False
+54283,2022,Incendio forestal,False,Random Forest,Base + HAND,0.015066,0.424643,False
+54427,2022,Incendio forestal,False,Random Forest,Base + HAND,0.012566,0.424643,False
+54816,2022,Incendio forestal,False,Random Forest,Base + HAND,0.296775,0.424643,False
+54883,2022,Incendio forestal,False,Random Forest,Base + HAND,0.017019,0.424643,False
+55273,2022,Incendio forestal,False,Random Forest,Base + HAND,0.740266,0.424643,True
+37559,2019,Deslizamiento,True,Random Forest,Base + las tres variables,0.770515,0.457699,True
+37563,2019,Inundación,False,Random Forest,Base + las tres variables,0.772215,0.457699,True
+37568,2019,Deslizamiento,True,Random Forest,Base + las tres variables,0.942801,0.457699,True
+40591,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.384195,0.457699,False
+40624,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.631866,0.457699,True
+40635,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.323552,0.457699,False
+40643,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.260344,0.457699,False
+40775,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.359731,0.457699,False
+40791,2019,Incendio forestal,False,Random Forest,Base + las tres variables,0.107770,0.457699,False
+37595,2019,Deslizamiento,True,Random Forest,Base + las tres variables,0.826013,0.457699,True
+37600,2019,Deslizamiento,True,Random Forest,Base + las tres variables,0.836668,0.457699,True
+37604,2019,Deslizamiento,True,Random Forest,Base + las tres variables,0.733530,0.457699,True
+42868,2020,Deslizamiento,True,Random Forest,Base + las tres variables,0.304334,0.408660,False
+42870,2020,Deslizamiento,True,Random Forest,Base + las tres variables,0.799387,0.408660,True
+42878,2020,Deslizamiento,True,Random Forest,Base + las tres variables,0.863112,0.408660,True
+46184,2020,Incendio forestal,False,Random Forest,Base + las tres variables,0.100745,0.408660,False
+46211,2020,Incendio forestal,False,Random Forest,Base + las tres variables,0.076754,0.408660,False
+46220,2020,Incendio forestal,False,Random Forest,Base + las tres variables,0.048011,0.408660,False
+49053,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.767508,0.325013,True
+49062,2021,Incendio forestal,False,Random Forest,Base + las tres variables,0.144239,0.325013,False
+49069,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.618950,0.325013,True
+49128,2021,Incendio forestal,False,Random Forest,Base + las tres variables,0.444844,0.325013,True
+49137,2021,Incendio forestal,False,Random Forest,Base + las tres variables,0.393976,0.325013,True
+49138,2021,Incendio forestal,False,Random Forest,Base + las tres variables,0.445459,0.325013,True
+49146,2021,Incendio forestal,False,Random Forest,Base + las tres variables,0.182045,0.325013,False
+49164,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.425185,0.325013,True
+49180,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.823342,0.325013,True
+49181,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.493913,0.325013,True
+49182,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.761698,0.325013,True
+49183,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.680192,0.325013,True
+49184,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.309189,0.325013,False
+49172,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.732350,0.325013,True
+49173,2021,Deslizamiento,True,Random Forest,Base + las tres variables,0.823862,0.325013,True
+52467,2022,Deslizamiento,True,Random Forest,Base + las tres variables,0.677241,0.424554,True
+52402,2022,Deslizamiento,True,Random Forest,Base + las tres variables,0.747593,0.424554,True
+53562,2022,Deslizamiento,True,Random Forest,Base + las tres variables,0.753607,0.424554,True
+53955,2022,Inundación,False,Random Forest,Base + las tres variables,0.076088,0.424554,False
+53957,2022,Inundación,False,Random Forest,Base + las tres variables,0.042589,0.424554,False
+53967,2022,Deslizamiento,True,Random Forest,Base + las tres variables,0.379269,0.424554,False
+53431,2022,Deslizamiento,True,Random Forest,Base + las tres variables,0.652388,0.424554,True
+54200,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.037609,0.424554,False
+54283,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.048494,0.424554,False
+54427,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.039288,0.424554,False
+54816,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.496997,0.424554,True
+54883,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.093617,0.424554,False
+55273,2022,Incendio forestal,False,Random Forest,Base + las tres variables,0.772080,0.424554,True

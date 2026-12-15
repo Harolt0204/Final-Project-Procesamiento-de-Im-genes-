@@ -16,10 +16,14 @@ RANGES = {"dNDVI": (-0.30, 0.30), "dBSI": (-0.25, 0.25)}
 PALETTES = {"dNDVI": ["#993a28", "#f5f1e8", "#165b47"], "dBSI": ["#165b47", "#f5f1e8", "#993a28"]}
 
 
-def indices(scene_id):
-    image = ee.ImageCollection.fromImages([ee.Image(f"{SENTINEL}/{scene_id}")]).linkCollection(
+def cloud_scored_scene(scene_id):
+    return ee.ImageCollection.fromImages([ee.Image(f"{SENTINEL}/{scene_id}")]).linkCollection(
         ee.ImageCollection(CLOUD_SCORE), ["cs_cdf"]
     ).first()
+
+
+def indices(scene_id):
+    image = cloud_scored_scene(scene_id)
     blue, red, nir, swir = [image.select(band).toFloat() for band in ("B2", "B4", "B8", "B11")]
     ndvi = nir.subtract(red).divide(nir.add(red)).updateMask(nir.add(red).neq(0)).rename("NDVI")
     bsi_sum = swir.add(red).add(nir).add(blue)
