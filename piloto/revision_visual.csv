@@ -1,0 +1,25 @@
+﻿id_sngr,clase,fecha,lat,lon,fecha_antes,fecha_despues,estado,revision_visual,notas_visuales
+30297,Deslizamiento,2018-05-02,0.297142,-78.787759,,,Sin par óptico bajo el criterio del piloto,sin par para revisar,
+42868,Deslizamiento,2020-02-15,0.404479,-78.529462,2020-02-11,2020-03-02,Par seleccionado,cambio visible por verificar,"La mancha clara al oeste del punto, junto a la vía, parece ampliarse. La bruma posterior y el suelo ya expuesto en la primera escena dificultan atribuirla al deslizamiento."
+42870,Deslizamiento,2020-02-25,0.392247,-78.521681,2020-02-11,2020-03-22,Par seleccionado,sin cambio claro en RGB,La vía y las manchas de suelo expuesto próximas al punto se ven similares en ambas fechas.
+42897,Deslizamiento,2020-11-17,0.3383,-78.4281,2020-11-12,,Sin par óptico bajo el criterio del piloto,sin par para revisar,
+53562,Deslizamiento,2022-04-20,0.2216,-78.6515,2022-04-16,2022-04-26,Par seleccionado,ambiguo,Hay nubes parciales en la toma posterior y suelo claro junto a la vía en ambas fechas.
+53431,Deslizamiento,2022-06-10,0.326,-78.557,2022-05-31,2022-06-15,Par seleccionado,sin cambio claro en RGB,"El cauce, la vía y las laderas vecinas se ven similares. No se distingue una cicatriz nueva en el recorte."
+58504,Deslizamiento,2023-03-11,0.3501,-78.447,,2023-04-26,Sin par óptico bajo el criterio del piloto,sin par para revisar,
+59619,Deslizamiento,2023-04-08,0.3522,-78.2344,2023-03-22,2023-04-11,Par seleccionado,ambiguo,La bruma y la nubosidad cambian entre escenas. El recorte central no permite identificar una cicatriz con confianza.
+34175,Incendio forestal,2018-09-26,0.27342103,-78.3021545,,,Sin par óptico bajo el criterio del piloto,sin par para revisar,
+40760,Incendio forestal,2019-08-31,0.2775,-78.329,2019-08-30,2019-09-09,Par seleccionado,ambiguo,Variación difusa de tono sobre parcelas. La escena posterior presenta bruma local.
+40820,Incendio forestal,2019-09-10,0.3376,-78.2976,2019-08-30,2019-10-14,Par seleccionado,cambio visible por verificar,Aumenta el área oscura-rojiza al oeste del punto. Compatible con una perturbación de la vegetación; comprobar con NBR.
+46187,Incendio forestal,2020-09-16,0.305861,-78.289996,2020-08-24,2020-09-28,Par seleccionado,cambio visible por verificar,Variación marcada de tono en el borde de parcelas al este del centro. Quema y cambio agrícola requieren contraste adicional.
+61782,Incendio forestal,2023-08-18,0.3253,-78.2754,2023-08-04,2023-08-19,Par seleccionado,sin cambio claro en RGB,El patrón de parcelas y laderas al centro se conserva entre fechas.
+61856,Incendio forestal,2023-08-19,0.287,-78.256,2023-08-04,2023-09-08,Par seleccionado,ambiguo,"Cambios de tono cercanos al cauce, con diferencias de iluminación entre escenas."
+62527,Incendio forestal,2023-09-06,0.4419,-78.5258,2023-08-29,2023-09-08,Par seleccionado,cambio visible por verificar,Parche más oscuro hacia el norte del centro. La evidencia RGB no identifica su causa.
+63263,Incendio forestal,2023-09-18,0.291,-78.259,2023-09-13,2023-09-23,Par seleccionado,sin cambio claro en RGB,La vegetación y las parcelas cercanas al centro muestran un patrón similar.
+37563,Inundación,2019-04-04,0.2415,-78.7827,2019-04-02,2019-04-07,Par seleccionado,sin cambio claro en RGB,El cauce y las construcciones próximas parecen estables en las dos tomas.
+53957,Inundación,2022-05-19,0.282,-78.283,2022-05-06,2022-05-21,Par seleccionado,ambiguo,Las diferencias de bruma y contraste en el entorno urbano dificultan atribuir cambios.
+58699,Inundación,2023-03-15,0.3589,-78.2499,2023-02-25,2023-03-17,Par seleccionado,sin cambio claro en RGB,"Las parcelas, vías y construcciones cercanas se ven similares."
+58705,Inundación,2023-03-15,0.2736,-78.5866,2023-01-16,2023-03-17,Par seleccionado,ambiguo,"Se observa una diferencia de tono junto al cauce y la vía, sin una extensión de agua clara."
+60286,Inundación,2023-04-23,0.3972,-78.4806,2023-04-11,2023-05-11,Par seleccionado,ambiguo,"Tonos más oscuros en la toma posterior. El cauce sigue visible, sin una extensión de agua distinguible."
+65815,Inundación,2023-12-19,0.4,-78.522,2023-12-02,2024-01-06,Par seleccionado,ambiguo,Diferencias de tono y bruma en la toma posterior. La escena está a 18 días del evento.
+65818,Inundación,2023-12-19,0.303,-78.258,2023-11-17,2024-01-01,Par seleccionado,ambiguo,La bruma posterior dificulta interpretar el área urbana y los bordes del cauce.
+65819,Inundación,2023-12-19,0.303,-78.567,2023-12-07,2024-01-06,Par seleccionado,ambiguo,"Nube brillante y bruma sobre parte del recorte posterior, con detalle insuficiente para delimitar el cambio."

@@ -1,0 +1,17 @@
+﻿combinacion,ponderado,variables,AP_calibracion_por_anio
+NDVI + pendiente + lluvia,True,3,0.963922
+NDVI + pendiente + lluvia,False,3,0.958545
+NDVI + pendiente + BSI + lluvia,True,4,0.929641
+NDVI + lluvia,True,2,0.923840
+NDVI + pendiente + BSI + lluvia,False,4,0.922415
+NDVI + lluvia,False,2,0.917082
+NDVI + BSI + lluvia,True,3,0.897016
+NDVI + BSI + lluvia,False,3,0.892679
+NDVI + pendiente,False,2,0.812984
+NDVI + pendiente,True,2,0.805476
+NDVI + pendiente + BSI,True,3,0.663368
+NDVI + pendiente + BSI,False,3,0.643589
+NDVI,True,1,0.522329
+NDVI,False,1,0.437567
+NDVI + BSI,True,2,0.436663
+NDVI + BSI,False,2,0.401759

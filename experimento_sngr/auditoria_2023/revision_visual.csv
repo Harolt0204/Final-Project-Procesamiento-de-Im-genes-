@@ -1,0 +1,11 @@
+﻿id_sngr,fecha,clase,positivo,detectado,lectura_visual,nota
+58700,2023-03-15,Inundación,False,True,Cambio visual débil,Zona agrícola plana con estructuras brillantes. El cambio en RGB cerca del punto es leve y la lluvia previa es elevada.
+60378,2023-04-25,Inundación,False,True,Cambio junto a vía o drenaje,Aparece una franja de suelo expuesto al sur del punto. La escena anterior tiene nubes locales; con RGB no se puede atribuir la franja a un proceso específico.
+61474,2023-07-03,Incendio forestal,False,True,Oscurecimiento extendido compatible con quema,"Oscurecimiento amplio después del evento, con pérdida de vegetación y aumento de suelo expuesto en la zona comparable. Hay nubes parciales antes."
+61443,2023-08-12,Incendio forestal,False,True,Cambio visual débil,La ladera presenta tonos similares y cambios espectrales pequeños cerca del punto; las fechas de comparación abarcan más de un mes.
+62126,2023-08-27,Incendio forestal,False,True,Oscurecimiento localizado compatible con quema,"Se distingue una banda oscura alargada que cruza el punto, con descenso de NDVI y aumento de BSI. Contrastar con NBR y delimitación del incendio."
+62355,2023-09-01,Incendio forestal,False,True,Oscurecimiento localizado compatible con quema,Aparece una mancha oscura estrecha hacia el norte del punto; los máximos de cambio se concentran en la misma franja.
+64199,2023-10-08,Incendio forestal,False,True,Oscurecimiento extendido compatible con quema,"El oscurecimiento es amplio, no una cicatriz aislada. La escena anterior también presenta un sector oscuro y la posterior está a 30 días del evento."
+65748,2023-12-18,Deslizamiento,True,False,Cicatriz no distinguible en el recorte,El cambio cerca de la coordenada es heterogéneo. La escena posterior está a 39 días; se necesita una observación más cercana o verificar la ubicación con el reporte.
+65771,2023-12-19,Inundación,False,True,Cambio junto a vía o drenaje,"Hay un parche de cambio al suroeste de la cruz, próximo al corredor lineal. Parte del cambio difuso puede deberse a bruma; no se confirma inundación ni deslizamiento en RGB."
+65794,2023-12-19,Deslizamiento,True,False,Cicatriz no distinguible en el recorte,El cambio alrededor del punto es débil y la primera escena presenta bruma al sur. Conviene contrastar con imágenes de mayor resolución y con la ubicación original.
