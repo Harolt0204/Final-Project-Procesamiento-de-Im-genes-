@@ -11,6 +11,7 @@ Uso (desde la raíz del repositorio):
 import json
 import math
 import sys
+from datetime import UTC, datetime
 from pathlib import Path
 
 import geopandas as gpd
@@ -19,6 +20,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
+from ampliar_sngr import read_cache  # noqa: E402
 from validacion_espacial_sngr import CLASSES, normalize  # noqa: E402
 
 EXP = ROOT / "experimento_sngr"
@@ -26,6 +28,7 @@ ESP = EXP / "validacion_espacial"
 PIL = ROOT / "piloto"
 OUT = ROOT / "web" / "public" / "data"
 IMG = ROOT / "web" / "public" / "img"
+ACIERTOS = EXP / "aciertos_2023"
 
 # Umbral elegido en calibración para la prueba de 2023 (notebook 04, tabla de resultados).
 UMBRAL_2023 = 0.58
@@ -112,6 +115,9 @@ def eventos():
     elig_idx = elig.set_index("id_sngr")
     prueba = read(EXP / "predicciones_prueba_2023.csv")
     diag = read(EXP / "auditoria_2023" / "diagnostico.csv").set_index("id_sngr")
+    pares = read_cache()
+    revision = ACIERTOS / "revision_visual.csv"
+    notas_aciertos = read(revision).set_index("id_sngr") if revision.is_file() else None
     for _, r in prueba.iterrows():
         props = {"id": int(r.id_sngr), "fase": "prueba2023", "clase": r.clase, "fecha": r.fecha,
                  "anio": 2023, "canton": "Cotacachi", "estado": "evaluable",
@@ -124,6 +130,13 @@ def eventos():
                          aportes={"dNDVI_p10": num(d.aporte_dNDVI_p10, 3),
                                   "pendiente_p90": num(d.aporte_pendiente_deg_p90, 3),
                                   "lluvia_7d": num(d.aporte_lluvia_7d_mm, 3)})
+        elif r.positivo and r.detectado:
+            acierto = imagenes_acierto(int(r.id_sngr), pares)
+            if acierto:
+                props.update(acierto)
+                if notas_aciertos is not None and r.id_sngr in notas_aciertos.index:
+                    d = notas_aciertos.loc[r.id_sngr]
+                    props.update(lectura=d.lectura_visual, nota=d.nota)
         feats.append(feature(r.lon, r.lat, props))
     for _, r in elig[(elig.particion == "prueba") & (elig.estado != "evaluable")].iterrows():
         feats.append(feature(r.lon, r.lat, {
@@ -232,10 +245,24 @@ def metricas():
     }
 
 
+def imagenes_acierto(event_id, pares):
+    carpeta = ACIERTOS / "imagenes"
+    lados = ("antes", "despues")
+    if not all((carpeta / f"{event_id}_{lado}.png").is_file() for lado in lados):
+        return {}
+    par = pares[event_id]["par"]
+    fechas = {
+        f"fecha_{lado}": datetime.fromtimestamp(par[lado]["fecha_ms"][0] / 1000, UTC).date().isoformat()
+        for lado in lados
+    }
+    indices = all((carpeta / f"{event_id}_{indice}.png").is_file() for indice in ("dNDVI", "dBSI"))
+    return {"img": "acierto", "indices": indices, **fechas}
+
+
 def imagenes():
     IMG.mkdir(parents=True, exist_ok=True)
     total = 0
-    for origen in [PIL / "imagenes", EXP / "auditoria_2023" / "imagenes"]:
+    for origen in [PIL / "imagenes", EXP / "auditoria_2023" / "imagenes", ACIERTOS / "imagenes"]:
         for png in origen.glob("*.png"):
             destino = IMG / f"{png.stem}.webp"
             Image.open(png).save(destino, "WEBP", quality=88, method=6)

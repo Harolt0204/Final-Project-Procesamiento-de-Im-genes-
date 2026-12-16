@@ -252,13 +252,21 @@ function Piloto() {
 }
 
 export default function ResultsPanel() {
-  const { fase, modelo, umbral } = useEstado()
+  const { fase, modelo, umbral, seleccionar } = useEstado()
   const { metricas } = useDatos()
   const { poblacion, resumen } = useVista()
   if (fase === 'piloto') return <Piloto />
+  const ejemplo = fase === 'prueba2023' && poblacion.find((e) => e.p.id === 60281 && e.p.img === 'acierto')
   const u = umbral ?? (fase === 'prueba2023' ? metricas.umbral_2023 : fase === 'desarrollo' ? null : metricas.modelos[modelo].umbral)
   return (
     <>
+      {ejemplo && (
+        <div className="bloque">
+          <button className="enlace" onClick={() => seleccionar(ejemplo.p.uid)}>
+            Ver antes y después del evento #60281
+          </button>
+        </div>
+      )}
       <Umbral />
       <Matriz r={resumen} />
       <Distribucion evs={poblacion} umbral={u} />

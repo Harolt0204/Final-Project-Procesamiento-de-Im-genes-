@@ -59,7 +59,7 @@ export interface EventoProps {
   s_rf?: number
   u_rf?: number
   d_rf?: boolean
-  img?: 'piloto' | 'auditoria'
+  img?: 'piloto' | 'auditoria' | 'acierto'
   indices?: boolean
   fecha_antes?: string
   fecha_despues?: string
